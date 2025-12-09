@@ -1,0 +1,29 @@
+# API Settings (IMPORTANT: Do not upload!)
+config.json
+
+# Ngrok
+ngrok.exe
+ngrok
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
