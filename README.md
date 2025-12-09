@@ -1,4 +1,4 @@
-# 🛡️ 樂齡守護 - 防傾倒監測系統 v3.0
+# 🛡️ 樂齡守護 - 防傾倒監測系統 v3.0 by SoneWang
 
 ![Version](https://img.shields.io/badge/Version-3.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
